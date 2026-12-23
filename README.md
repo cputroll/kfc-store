@@ -1,2 +1,2 @@
 # kfc-store
-File store
+Chunked file store.
